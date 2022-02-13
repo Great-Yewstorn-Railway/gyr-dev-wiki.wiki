@@ -1,1 +1,1 @@
-Welcome to the gyr-dev-wiki wiki!
+This is the wiki page for Great Yewstorn Railway developers to use to create, update & delete modules, projects & other stuff in our game. Each page is assigned a topic so everything is together
